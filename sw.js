@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bmi-calculator-v2';
+const CACHE_NAME = 'bmi-calculator-v3';
 const urlsToCache = [
   './',
   './index.html',
