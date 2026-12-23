@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bmi-calculator-v4-bridge225-pngld-viral1';
+const CACHE_NAME = 'bmi-calculator-v5-bridge225-pngld-viral1';
 const urlsToCache = [
   './',
   './index.html',
